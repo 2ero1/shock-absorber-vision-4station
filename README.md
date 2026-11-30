@@ -102,14 +102,16 @@
 
 ## 实例图集
 
+> 工位4/工位1+2 的现场运行原图与历史结果按现场留存策略定期清理（保留天数可配置），以下为本仓库可公开的最新现场图与交付版样例。
+
 | 工位 | 原图 | 结果图 |
 | --- | --- | --- |
-| 工位1+2 | ![控制台界面](assets/station1_ui.png) | — |
-| 工位2 Top1 / Top2 | ![工位2 Top1](assets/station2_top1_raw.jpg) ![工位2 Top2](assets/station2_top2_raw.jpg) | — |
+| 工位1+2 控制台 | ![控制台界面](assets/station1_ui.png) | — |
+| 工位2 Top1 / Top2 采集样例 | ![工位2 Top1](assets/station2_top1_raw.jpg) ![工位2 Top2](assets/station2_top2_raw.jpg) | — |
+| 工位3 控制台（v13，2026-11-17 现场验证） | ![工位3 控制台](assets/station3_console_v13.jpg) | — |
 | 工位3 Top1 | ![工位3 Top1 原图](assets/station3_top1_raw.jpg) | ![工位3 Top1 结果](assets/station3_top1_result.jpg) |
 | 工位3 Top2 | ![工位3 Top2 原图](assets/station3_top2_raw.jpg) | ![工位3 Top2 结果](assets/station3_top2_result.jpg) |
-| 工位4 Top1 正/反面 | ![Top1 正面](assets/station4_top1_front.jpg) ![Top1 反面](assets/station4_top1_back.jpg) | — |
-| 工位4 Top2 正/反面 | ![Top2 正面](assets/station4_top2_front.jpg) ![Top2 反面](assets/station4_top2_back.jpg) | — |
+| 工位4 Top2 判面（v18 红圈过渡差，2026-11-17 现场实跑：背景环 61.0 / 橙色外环 52.8 / 过渡差 8.3 → 判定正面） | — | ![工位4 Top2 现场结果](assets/station4_top2_rededge_result.jpg) |
 
 ## 安装包下载（Releases）
 
