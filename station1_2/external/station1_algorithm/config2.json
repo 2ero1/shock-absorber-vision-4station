@@ -1,0 +1,31 @@
+{
+  "input_path": "images",
+  "outer_circle": {
+    "outer_expected_radius_px": 722.0,
+    "outer_radius_min_px": 700.0,
+    "outer_radius_max_px": 750.0,
+    "outer_center_prior_x_px": 2993.0,
+    "outer_center_prior_y_px": 2138.0,
+    "outer_max_center_offset_px": 120.0,
+    "outer_angle_samples": 720,
+    "outer_radius_samples": 251,
+    "outer_radial_blur_ksize": 7,
+    "outer_radial_blur_sigma": 1.5,
+    "outer_min_edge_strength": 2.0,
+    "outer_candidates_per_angle": 3,
+    "outer_candidate_separation_px": 2.0,
+    "outer_min_arc_coverage": 0.55,
+    "outer_max_axis_ratio": 1.01,
+    "outer_max_fit_rms_px": 3.0,
+    "outer_ransac_residual_px": 2.5,
+    "outer_refine_residual_px": 3.0,
+    "outer_ransac_iterations": 4000,
+    "outer_random_seed": 20260717,
+    "debug": {
+      "save_outer_debug_images": false,
+      "save_outer_contour_points": true,
+      "save_outer_fit_inliers": true,
+      "draw_final_outer_circle": true
+    }
+  }
+}

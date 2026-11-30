@@ -1,0 +1,76 @@
+{
+  "input_path": "images",
+  "common": {
+    "debug": true,
+    "center_min_radius_px": 300,
+    "center_max_radius_px": 425,
+    "min_center_score": 0.15,
+    "blur_kernel": 5,
+    "center_prior_x_px": 2993,
+    "center_prior_y_px": 2138,
+    "center_max_offset_from_prior_px": 120,
+    "radial_seed_search_step_px": 40,
+    "radial_seed_search_rings": 2,
+    "radial_seed_max_fit_offset_px": 70,
+    "radial_angle_samples": 720,
+    "radial_radius_samples": 251,
+    "radial_blur_ksize": 9,
+    "radial_blur_sigma": 2.0,
+    "radial_min_edge_strength": 3.0,
+    "radial_edge_mode": "dark_band_outer",
+    "radial_outer_edge_min_offset_px": 8.0,
+    "radial_outer_edge_max_offset_px": 35.0,
+    "radial_outlier_mad_scale": 3.0,
+    "radial_min_outlier_px": 12.0,
+    "radial_fit_iterations": 2,
+    "radial_min_edge_points": 400,
+    "radial_min_coverage": 0.58,
+    "radial_max_fit_rms_px": 12.0,
+    "center_fit_max_axis_ratio": 1.08
+  },
+  "outer_circle": {
+    "outer_expected_radius_px": 725.0,
+    "outer_radius_min_px": 700.0,
+    "outer_radius_max_px": 750.0,
+    "outer_center_prior_x_px": 2993.0,
+    "outer_center_prior_y_px": 2138.0,
+    "outer_max_center_offset_px": 120.0,
+    "outer_angle_samples": 720,
+    "outer_radius_samples": 251,
+    "outer_radial_blur_ksize": 7,
+    "outer_radial_blur_sigma": 1.5,
+    "outer_min_edge_strength": 2.0,
+    "outer_candidates_per_angle": 3,
+    "outer_candidate_separation_px": 2.0,
+    "outer_min_arc_coverage": 0.55,
+    "outer_max_axis_ratio": 1.01,
+    "outer_max_fit_rms_px": 3.0,
+    "outer_ransac_residual_px": 2.5,
+    "outer_refine_residual_px": 3.0,
+    "outer_ransac_iterations": 4000,
+    "outer_random_seed": 20260717,
+    "debug": {
+      "save_outer_debug_images": false,
+      "save_outer_contour_points": true,
+      "save_outer_fit_inliers": true,
+      "draw_final_outer_circle": true
+    }
+  },
+  "crop": {
+    "enabled": true,
+    "size_px": 1700,
+    "format": "png",
+    "filename_suffix": "_cover"
+  },
+  "debug": {
+    "save_final_debug": true
+  },
+  "classifier": {
+    "method": "center_radius",
+    "expected_cover_type": "top2",
+    "calibration_short_side_px": 3648,
+    "center_radius_threshold_px": 367.5,
+    "center_radius_threshold_ratio": 0.10074,
+    "confident_margin_px": 25.0
+  }
+}

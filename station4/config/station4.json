@@ -1,0 +1,28 @@
+{
+  "python_exe": "prerequisites\\python-runtime\\python.exe",
+  "camera_serial": "DB2274454",
+  "camera_ip": "192.168.6.12",
+  "trigger_source": "Software",
+  "exposure_time_us": 5000,
+  "gain": 13,
+  "frame_timeout_ms": 3000,
+  "mvs_import_dir": "vendor\\MVS\\MvImport",
+  "\u8BF4\u660E": "\u5DE5\u4F4D4\u72EC\u7ACB\u5DE5\u63A7\u673A192.168.6.11:2000\uFF1B\u76F8\u673A192.168.6.12\uFF1B40001/40002/40003\u5BF9\u5E94\u4E0B\u65B9\u96F6\u57FA0/1/2\u3002bind_host\u4E0D\u4FEE\u6539Windows\u7F51\u5361\uFF0CSDK\u6309camera_serial\u9009\u76F8\u673A\u3002\u4FEE\u6539\u540E\u505C\u6B62\u901A\u8BAF\u518D\u542F\u52A8\u3002",
+  "plc": {
+    "enabled": true,
+    "auto_start": true,
+    "bind_host": "192.168.6.20",
+    "port": 2000,
+    "unit_id": 1,
+    "recipe_address": 0,
+    "face_address": 1,
+    "angle_address": 2,
+    "angle_scale": 100,
+    "worker_timeout_ms": 30000,
+    "acquisition_mode": "sdk",
+    "replay_top1": "",
+    "replay_top2": ""
+  },
+  "top2_pink_threshold": 4,
+  "top1_ring_threshold": 88
+}

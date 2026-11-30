@@ -1,0 +1,84 @@
+﻿{
+    "data_root":  "..\\..\\数据\\双工位数据",
+    "output_root":  "..\\..\\数据\\双工位数据\\results",
+    "station1":  {
+                     "enabled":  true,
+                     "camera_serial":  "DB1593547",
+                     "camera_ip":  "192.168.6.101",
+                     "trigger_source":  "Software",
+                     "exposure_time_us":  4000.0,
+                     "gain":  6.0,
+                     "frame_timeout_ms":  3000,
+                     "multi_shot_count":  3,
+                     "multi_shot_interval_ms":  0,
+                     "algorithm_max_workers":  1,
+                     "opencv_num_threads":  4,
+                     "reconnect_interval_ms":  2000,
+                     "keep_source_image":  true,
+                     "algorithm_root":  "external\\station1_algorithm",
+                     "top1_model_package":  "models\\top1",
+                     "top2_model_package":  "models\\top2",
+                     "mvs_import_dir":  "vendor\\MVS\\MvImport"
+                 },
+    "station2":  {
+                     "enabled":  true,
+                     "camera_ip":  "192.168.6.102",
+                     "incoming_dir":  "..\\..\\数据\\双工位数据\\picture\\station2\\incoming",
+                     "processing_dir":  "..\\..\\数据\\双工位数据\\picture\\station2\\processing",
+                     "error_dir":  "..\\..\\数据\\双工位数据\\picture\\station2\\error",
+                     "algorithm":  "config2",
+                     "file_stable_interval_ms":  200,
+                     "file_stable_checks":  3,
+                     "keep_source_image":  true,
+                     "network_trigger":  {
+                                             "host":  "192.168.6.102",
+                                             "port":  2000,
+                                             "payload":  "trigger",
+                                             "append_newline":  false,
+                                             "connect_timeout_ms":  1000,
+                                             "send_timeout_ms":  1000,
+                                             "image_timeout_ms":  5000
+                                         },
+                     "algorithm_root":  "external\\station2_algorithm"
+                 },
+    "ftp":  {
+                "server_tool":  "..\\..\\外部依赖\\SCMVS\\Applications\\Win32\\FtpServerTool.exe",
+                "listen_port":  2121,
+                "username":  "station2_camera"
+            },
+    "logging":  {
+                    "directory":  "..\\..\\数据\\双工位数据\\logs",
+                    "retention_days":  30
+                },
+    "debug":  {
+                  "save_final_debug":  true,
+                  "save_intermediate_images":  false,
+                  "retention_days":  30,
+                  "min_free_space_mb":  2048,
+                  "disk_cleanup_threshold_gb":  30,
+                  "disk_cleanup_interval_seconds":  60
+              },
+    "service":  {
+                    "bind_host":  "127.0.0.1",
+                    "port":  18080,
+                    "event_history_limit":  1000
+                },
+    "plc":  {
+                "enabled":  true,
+                "mode":  "server",
+                "bind_host":  "192.168.6.100",
+                "port":  2000,
+                "unit_id":  1,
+                "poll_interval_ms":  50,
+                "queue_maxsize":  100,
+                "station1":  {
+                                 "trigger_address":  0,
+                                 "result_address":  1
+                             },
+                "station2":  {
+                                 "trigger_address":  6,
+                                 "result_address":  7,
+                                 "angle_address":  8
+                             }
+            }
+}
