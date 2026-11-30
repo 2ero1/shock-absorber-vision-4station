@@ -8,9 +8,9 @@
 
 ## 整体效果
 
-**工位1 双工位孔洞计数**（WPF 控制台实时判定，6 大孔 + 6 小孔全部命中判 OK）：
+**工位1+2 双工位检测系统控制台**（V1.2.28 生产监控页：工位1 自动分类质量检测 / 工位2 工艺角度检测，双相机状态与 PLC 触发队列）：
 
-![工位1检测效果](assets/station1_result_01.png)
+![工位1+2控制台](assets/station1_ui.png)
 
 **工位3 Top1 铸字方向检测**（内圆定位 + 邻件屏蔽 + OBB 旋转框定位 R/L 铸字）：
 
@@ -105,7 +105,7 @@
 
 | 工位 | 原图 | 结果图 |
 | --- | --- | --- |
-| 工位1 | — | ![工位1效果](assets/station1_result_02.png) |
+| 工位1+2 | ![控制台界面](assets/station1_ui.png) | — |
 | 工位2 Top1 / Top2 | ![工位2 Top1](assets/station2_top1_raw.jpg) ![工位2 Top2](assets/station2_top2_raw.jpg) | — |
 | 工位3 Top1 | ![工位3 Top1 原图](assets/station3_top1_raw.jpg) | ![工位3 Top1 结果](assets/station3_top1_result.jpg) |
 | 工位3 Top2 | ![工位3 Top2 原图](assets/station3_top2_raw.jpg) | ![工位3 Top2 结果](assets/station3_top2_result.jpg) |
